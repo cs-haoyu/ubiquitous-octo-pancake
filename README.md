@@ -1,3 +1,5 @@
+FYI This is ~70% vibed by GPT-6.2 Astra.
+
 # Darktide Performance Optimiser
 
 Graphics presets, faster startup and cutscene controls for Warhammer 40,000: Darktide on Windows. Installation preserves your video settings. Applying a preset overwrites the settings it controls.
