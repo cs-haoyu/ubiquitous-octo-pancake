@@ -1,4 +1,4 @@
-Darktide Performance Optimiser 0.3.0
+Darktide Performance Optimiser 0.3.1
 
 Installation
 Install the Darktide Mod Loader and Darktide Mod Framework (DMF). With the game closed, extract the DarktidePerformanceOptimiser folder into the game's mods folder. Add DarktidePerformanceOptimiser on its own line in mods/mod_load_order.txt. To upgrade, replace the existing mod folder and keep its load-order entry.
